@@ -1,0 +1,14 @@
+[00:00:02.244] Server  LOG     ✓ Ready in 1606ms
+[00:00:09.629] Server  LOG     ○ Compiling / ...
+[00:00:22.471] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:58.414] Browser WARN    Image with src "/Ungu Creative Toko Pakaian Logo (1) (1).png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.414] Browser WARN    Image with src "/leting.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.414] Browser WARN    Image with src "/deskripsi_leting.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.414] Browser WARN    Image with src "/pelawan_merah.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.414] Browser WARN    Image with src "/deskripsi_pelawan_merah.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.414] Browser WARN    Image with src "/pules.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.415] Browser WARN    Image with src "/deskripsi_pules.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.415] Browser WARN    Image with src "/rempudong.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.415] Browser WARN    Image with src "/deskripsi_rempudong.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:58.415] Browser WARN    Image with src "/Gambar.JPG" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:02:23.390] Server  LOG     ✓ Finished writing to filesystem cache in 17.4s
